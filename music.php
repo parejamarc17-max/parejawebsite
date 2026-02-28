@@ -20,43 +20,84 @@
       <!-- MUSIC 1 -->
       <div class="music-card">
         <video controls muted>
-          <source src="images/Download (1).mp4" type="video/mp4">
+          <source src="assets/music/Download (1).mp4" type="video/mp4">
         </video>
-        <div class="music-title">🎵 Musika Uno</div>
+        <div class="music-title">🎵 Musika </div>
       </div>
 
       <!-- MUSIC 2 -->
       <div class="music-card">
         <video controls muted>
-          <source src="images/Download (2).mp4" type="video/mp4">
+          <source src="assets/music/Download (2).mp4" type="video/mp4">
         </video>
-        <div class="music-title">🎵 Musika Dos</div>
+        <div class="music-title">🎵 Musika </div>
       </div>
 
       <!-- MUSIC 3 -->
       <div class="music-card">
         <video controls muted>
-          <source src="images/Download (3).mp4" type="video/mp4">
+          <source src="assets/music/Download (3).mp4" type="video/mp4">
         </video>
-        <div class="music-title">🎵 Musika Tres</div>
+        <div class="music-title">🎵 Musika </div>
       </div>
 
       <!-- MUSIC 4 -->
       <div class="music-card">
         <video controls muted>
-          <source src="images/Download.mp4" type="video/mp4">
+          <source src="assets/music/Download (4).mp4" type="video/mp4">
         </video>
-        <div class="music-title">🎵 Musika Kwatro</div>
+        <div class="music-title">🎵 Musika </div>
       </div>
 
       <!-- MUSIC 5 -->
       <div class="music-card">
         <video controls muted>
-          <source src="images/Download (5).mp4" type="video/mp4">
+          <source src="assets/music/Download (5).mp4" type="video/mp4">
         </video>
-        <div class="music-title">🎵 Musika Singko</div>
+        <div class="music-title">🎵 Musika </div>
       </div>
 
+      <!-- MUSIC 6 -->
+      <div class="music-card">
+        <video controls muted>
+          <source src="images/Download (5).mp4" type="video/mp4">
+        </video>
+        <div class="music-title">🎵 Musika </div>
+      </div>
+
+      <!-- MUSIC 7 -->
+      <div class="music-card">
+        <video controls muted>
+          <source src="images/Download (5).mp4" type="video/mp4">
+        </video>
+        <div class="music-title">🎵 Musika </div>
+      </div>
+
+      <!-- MUSIC 8 -->
+      <div class="music-card">
+        <video controls muted>
+          <source src="images/Download (5).mp4" type="video/mp4">
+        </video>
+        <div class="music-title">🎵 Musika </div>
+      </div>
+
+      <!-- MUSIC 9 -->
+      <div class="music-card">
+        <video controls muted>
+          <source src="images/Download (5).mp4" type="video/mp4">
+        </video>
+        <div class="music-title">🎵 Musika </div>
+      </div>
+
+      <!-- MUSIC 10 -->
+      <div class="music-card">
+        <video controls muted>
+          <source src="images/Download (5).mp4" type="video/mp4">
+        </video>
+        <div class="music-title">🎵 Musika </div>
+      </div>
+
+      
     </div>
   </div>
   

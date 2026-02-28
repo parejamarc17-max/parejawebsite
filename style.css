@@ -144,11 +144,14 @@ button:hover,
   text-decoration: underline;
 }
 
-/* ===== PORTFOLIO BUTTONS ===== */
+/* =================================================
+   🎯 PORTFOLIO BUTTONS (Gradient Glow Buttons)
+================================================= */
+
 .design-buttons button,
 .graphic-sub-buttons button,
 .portfolio-btn {
-  background: linear-gradient(45deg, #ff6ec4, #7873f5); /* gradient background */
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
   border: none;
   padding: 12px 24px;
   margin: 8px;
@@ -158,20 +161,21 @@ button:hover,
   font-weight: bold;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 0 10px rgba(255, 110, 196, 0.5); /* initial soft glow */
+  box-shadow: 0 0 10px rgba(255, 110, 196, 0.5);
 }
 
-/* Hover Glow Effect */
+/* ✨ Hover Glow Effect */
 .design-buttons button:hover,
 .graphic-sub-buttons button:hover,
 .portfolio-btn:hover {
-  box-shadow: 0 0 20px rgba(255, 110, 196, 0.8), 
-              0 0 40px rgba(120, 115, 245, 0.6),
-              0 0 60px rgba(255, 110, 196, 0.4);
-  transform: scale(1.05); /* subtle pop effect */
+  box-shadow:
+    0 0 20px rgba(255, 110, 196, 0.8),
+    0 0 40px rgba(120, 115, 245, 0.6),
+    0 0 60px rgba(255, 110, 196, 0.4);
+  transform: scale(1.05);
 }
 
-/* Animated Background on Hover */
+/* 🌈 Animated Gradient Hover (specific buttons only) */
 .design-buttons button:hover,
 .graphic-sub-buttons button:hover {
   background: linear-gradient(45deg, #ff6ec4, #7873f5, #42e695, #00c3ff);
@@ -179,11 +183,96 @@ button:hover,
   animation: gradientAnimation 6s ease infinite;
 }
 
-/* Keyframes for background animation */
+/* 🎞 Gradient Animation Keyframes */
 @keyframes gradientAnimation {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
+}
+
+
+/* =================================================
+   📦 GENERAL CONTAINER
+================================================= */
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+
+/* =================================================
+   🔘 DOCUMENTS SUB MENU
+================================================= */
+
+.documents-sub-buttons {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.documents-sub-buttons button {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.documents-sub-buttons button:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+
+/* =================================================
+   🗂 PORTFOLIO SECTION
+================================================= */
+
+.portfolio {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+
+/* =================================================
+   🔲 ACTIVITY GRID
+================================================= */
+
+.portfolio ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 0;
+}
+
+.portfolio li a {
+  display: block;
+  padding: 15px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.portfolio li a:hover {
+  background: #333;
+  transform: translateY(-5px);
 }
 
 /* ===== ABOUT SECTION ===== */
@@ -218,51 +307,21 @@ button:hover,
 .highlight-cyan { color: #05d0eb; font-weight: bold; text-decoration: underline; }
 
 /* ===== MUSIC IBOX SECTION ===== */
-.music-ibox-section {
-  padding: 80px 20px; /* mas balanced spacing */
-  background: #111;
-  color: #fff;
-  text-align: center;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-/* MAIN BOX */
-.ibox {
-  width: 100%;
-  max-width: 900px;
-  padding: 40px;
-  border-radius: 20px;
-
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px);
-
-  transition: 0.4s ease;
-  
-  /* Initial soft glow */
-  box-shadow: 
-    0 0 20px rgba(255, 255, 255, 0.1),
-    0 20px 40px rgba(0, 0, 0, 0.6);
-}
-
-/* HOVER GLOW EFFECT */
-.ibox:hover {
-  box-shadow:
-    0 0 25px rgba(0, 255, 255, 0.6),
-    0 0 50px rgba(0, 255, 255, 0.4),
-    0 20px 40px rgba(0, 0, 0, 0.6);
-  transform: scale(1.02);
-}
-
-/* GRID */
 .music-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+  width: 100%;
+}
+
+/* video style */
+.music-grid iframe,
+.music-grid video {
+  width: 100%;
+  height: 140px;
+  border-radius: 12px;
+  border: none;
 }
 
 /* ===== GALLERY ===== */
