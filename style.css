@@ -1,0 +1,366 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4; /* Light gray main background */
+  color: #111;          /* Default text black */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background: #111; /* Black navbar */
+  color: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #60a5fa; /* Light blue hover */
+}
+
+/* ===== LOGO ===== */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo img {
+  width: 40px;
+  height: auto;
+  border-radius: 50%;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.content h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #111; /* Dark main title */
+}
+
+.content h3 {
+  color: #666; /* Gray subtitle */
+  margin-bottom: 30px;
+}
+
+/* ===== BUTTONS ===== */
+button,
+.portfolio-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 5px;
+  background: #2563eb; /* Blue button */
+  color: #fff;
+  transition: background 0.3s;
+}
+
+button:hover,
+.portfolio-btn:hover {
+  background: #1e40af; /* Darker blue on hover */
+}
+
+/* ===== PORTFOLIO BUTTON GROUPS ===== */
+.design-buttons,
+.graphic-sub-buttons {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.design-buttons button,
+.graphic-sub-buttons button {
+  background: #374151; /* Dark gray buttons */
+  color: #fff;
+}
+
+.design-buttons button:hover,
+.graphic-sub-buttons button:hover {
+  background: #2563eb; /* Blue hover */
+}
+
+/* ===== PORTFOLIO ITEMS (Designer Poops) ===== */
+.portfolio-scroll-container {
+  display: none;
+  margin-top: 25px;
+}
+
+.item {
+  display: inline-block;
+  margin: 10px;
+}
+
+.item img {
+  width: 200px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.web-link {
+  display: block;
+  margin-top: 5px;
+  color: #2563eb; /* Blue links */
+  text-decoration: underline;
+}
+
+/* ===== PORTFOLIO BUTTONS ===== */
+.design-buttons button,
+.graphic-sub-buttons button,
+.portfolio-btn {
+  background: linear-gradient(45deg, #ff6ec4, #7873f5); /* gradient background */
+  border: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 110, 196, 0.5); /* initial soft glow */
+}
+
+/* Hover Glow Effect */
+.design-buttons button:hover,
+.graphic-sub-buttons button:hover,
+.portfolio-btn:hover {
+  box-shadow: 0 0 20px rgba(255, 110, 196, 0.8), 
+              0 0 40px rgba(120, 115, 245, 0.6),
+              0 0 60px rgba(255, 110, 196, 0.4);
+  transform: scale(1.05); /* subtle pop effect */
+}
+
+/* Animated Background on Hover */
+.design-buttons button:hover,
+.graphic-sub-buttons button:hover {
+  background: linear-gradient(45deg, #ff6ec4, #7873f5, #42e695, #00c3ff);
+  background-size: 400% 400%;
+  animation: gradientAnimation 6s ease infinite;
+}
+
+/* Keyframes for background animation */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== ABOUT SECTION ===== */
+#about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 40px;
+  background: #fff;
+  color: #111;
+}
+
+.about-left {
+  flex: 1;
+  min-width: 260px;
+}
+
+.about-left h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.about-right {
+  flex: 2;
+  min-width: 260px;
+  line-height: 1.7;
+}
+
+/* ===== HIGHLIGHTS ===== */
+.highlight-green { color: #c3e408; font-weight: bold; }
+.highlight-blue { color: #60a5fa; }
+.highlight-cyan { color: #05d0eb; font-weight: bold; text-decoration: underline; }
+
+/* ===== MUSIC IBOX SECTION ===== */
+.music-ibox-section {
+  padding: 80px 20px; /* mas balanced spacing */
+  background: #111;
+  color: #fff;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN BOX */
+.ibox {
+  width: 100%;
+  max-width: 900px;
+  padding: 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  transition: 0.4s ease;
+  
+  /* Initial soft glow */
+  box-shadow: 
+    0 0 20px rgba(255, 255, 255, 0.1),
+    0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* HOVER GLOW EFFECT */
+.ibox:hover {
+  box-shadow:
+    0 0 25px rgba(0, 255, 255, 0.6),
+    0 0 50px rgba(0, 255, 255, 0.4),
+    0 20px 40px rgba(0, 0, 0, 0.6);
+  transform: scale(1.02);
+}
+
+/* GRID */
+.music-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* ===== GALLERY ===== */
+.gallery-container {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 50px auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.gallery-track img {
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: #fff;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.arrow-left { left: 10px; }
+.arrow-right { right: 10px; }
+
+.arrow:hover { background: rgba(0,0,0,0.8); }
+
+/* ===== POPUP / CONTACT ===== */
+.popup {
+  display: none;
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: red;
+}
+
+.popup-box img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  #about { flex-direction: column; }
+  .gallery-container { width: 95%; }
+  nav { flex-direction: column; gap: 15px; }
+  nav ul { flex-wrap: wrap; justify-content: center; }
+}
