@@ -16,10 +16,10 @@
 <div class="gallery-container">
   <button class="arrow arrow-left">&#10094;</button>
   <div class="gallery-track">
-    <img src="https://picsum.photos/id/1015/800/400" alt="Image 1">
-    <img src="https://picsum.photos/id/1016/800/400" alt="Image 2">
-    <img src="https://picsum.photos/id/1018/800/400" alt="Image 3">
-    <img src="https://picsum.photos/id/1020/800/400" alt="Image 4">
+    <img src="assets/images/image1.jpg" alt="Image 1">
+    <img src="assets/images/image2.jpg" alt="Image 2">
+    <img src="assets/images/image3.jpg" alt="Image 3">
+    <img src="assets/images/image4.jpg" alt="Image 4">
   </div>
   <button class="arrow arrow-right">&#10095;</button>
 </div>

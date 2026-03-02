@@ -1,6 +1,6 @@
 <nav>
   <a href="index.php" class="logo">
-    <img src="images/logo.png" alt="Vons Studio Logo">
+    <img src="assets/images/logo 1.png" alt="Vons Studio Logo">
     <span>Vons Studio</span>
   </a>
 

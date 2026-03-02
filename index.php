@@ -48,7 +48,7 @@
     <span class="close-btn" onclick="closeDesigner()">×</span>
     <h2>Designer</h2>
     <p>Designed & Developed by Marc Von Pareja</p>
-    <img src="images/pareja marc.jpg" alt="Designer">
+    <img src="assets/images/pareja marc.jpg" alt="Designer">
   </div>
 </div>
 
